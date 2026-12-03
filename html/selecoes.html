@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seleções classificadas · Copa Feminina 2027</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+  <header class="cabecalho">
+    <div class="container">
+      <a class="logo" href="../index.html">Copa Feminina 2027</a>
+      <nav aria-label="Principal">
+        <ul class="menu">
+          <li><a href="../index.html">Início</a></li>
+          <li><a href="selecoes.html" aria-current="page">Seleções</a></li>
+          <li><a href="sedes.html">Sedes</a></li>
+          <li><a href="jogos.html">Jogos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <div class="container">
+
+      <div class="titulo-pagina">
+        <h1>Seleções classificadas</h1>
+        <p>32 vagas no total. A lista cresce conforme as eliminatórias e a repescagem terminam.</p>
+      </div>
+
+      <section class="filtros" aria-label="Filtros">
+        <div class="filtros__botoes" role="group" aria-label="Filtrar por confederação">
+          <button type="button" class="chip" data-confederacao="todas" aria-pressed="true">Todas</button>
+          <button type="button" class="chip" data-confederacao="AFC" aria-pressed="false">AFC</button>
+          <button type="button" class="chip" data-confederacao="CAF" aria-pressed="false">CAF</button>
+          <button type="button" class="chip" data-confederacao="Concacaf" aria-pressed="false">Concacaf</button>
+          <button type="button" class="chip" data-confederacao="Conmebol" aria-pressed="false">Conmebol</button>
+          <button type="button" class="chip" data-confederacao="OFC" aria-pressed="false">OFC</button>
+          <button type="button" class="chip" data-confederacao="UEFA" aria-pressed="false">UEFA</button>
+        </div>
+        <div class="filtros__busca">
+          <label for="busca">Buscar seleção (desafio D5.2)</label>
+          <input type="search" id="busca" name="busca" placeholder="Digite um nome">
+        </div>
+        <p class="filtros__contagem" aria-live="polite">Mostrando <span id="total-selecoes">[N]</span> seleções</p>
+      </section>
+
+      <!-- Estes cards serão gerados por JavaScript a partir de dados/selecoes.json (T12).
+           Abaixo, 8 cards de exemplo para estilizar. -->
+      <ul class="grade-selecoes" id="lista-selecoes">
+        <li class="selecao">
+          <div class="placeholder">Bandeira ou sigla</div>
+          <h3>[Nome da seleção]</h3>
+          <p>[Confederação]</p>
+        </li>
+        <li class="selecao">
+          <div class="placeholder">Bandeira ou sigla</div>
+          <h3>[Nome da seleção]</h3>
+          <p>[Confederação]</p>
+        </li>
+        <li class="selecao">
+          <div class="placeholder">Bandeira ou sigla</div>
+          <h3>[Nome da seleção]</h3>
+          <p>[Confederação]</p>
+        </li>
+        <li class="selecao">
+          <div class="placeholder">Bandeira ou sigla</div>
+          <h3>[Nome da seleção]</h3>
+          <p>[Confederação]</p>
+        </li>
+        <li class="selecao">
+          <div class="placeholder">Bandeira ou sigla</div>
+          <h3>[Nome da seleção]</h3>
+          <p>[Confederação]</p>
+        </li>
+        <li class="selecao">
+          <div class="placeholder">Bandeira ou sigla</div>
+          <h3>[Nome da seleção]</h3>
+          <p>[Confederação]</p>
+        </li>
+        <li class="selecao">
+          <div class="placeholder">Bandeira ou sigla</div>
+          <h3>[Nome da seleção]</h3>
+          <p>[Confederação]</p>
+        </li>
+        <li class="selecao">
+          <div class="placeholder">Bandeira ou sigla</div>
+          <h3>[Nome da seleção]</h3>
+          <p>[Confederação]</p>
+        </li>
+      </ul>
+
+      <p class="nota-dev">Cards gerados a partir de dados/selecoes.json (T12), com a fonte de cada informação.</p>
+
+    </div>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Projeto escolar de Desenvolvimento Web · Fontes dos dados: <a href="#">[links das fontes]</a></p>
+    </div>
+  </footer>
+</body>
+</html>

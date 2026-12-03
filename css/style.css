@@ -186,3 +186,47 @@ a { color: inherit; }
 @media (min-width: 900px) {
   .grade-sedes { grid-template-columns: repeat(4, 1fr); }
 }
+
+/* ===== Seleções: filtros ===== */
+.filtros {
+  background: var(--cor-superficie); border-radius: var(--raio); padding: 16px 18px; margin-bottom: 24px;
+}
+.filtros__botoes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.chip {
+  font: inherit; font-weight: 500; cursor: pointer;
+  padding: 7px 16px; border-radius: 999px;
+  border: 2px solid var(--cor-destaque); background: var(--cor-fundo); color: var(--cor-texto);
+}
+.chip:hover { background: #e4e4e4; }
+.chip[aria-pressed="true"] { background: var(--cor-destaque); color: #fff; font-weight: 700; }
+
+.filtros__busca { display: flex; flex-direction: column; gap: 6px; }
+.filtros__busca label { font-size: 0.85rem; font-weight: 700; }
+.filtros__busca input { width: 100%; max-width: 380px; }
+.filtros__contagem { margin: 12px 0 0; font-size: 0.9rem; }
+
+/* Campos de texto (também usados no formulário da parte 5) */
+input[type="text"], input[type="email"], input[type="search"], input[type="number"] {
+  font: inherit; padding: 10px 12px; border: 1px solid #8a8a8a; border-radius: 8px;
+  background: #fff; color: var(--cor-texto);
+}
+input::placeholder { color: #767676; }
+
+/* ===== Seleções: cards ===== */
+.grade-selecoes { display: grid; gap: 16px; grid-template-columns: 1fr; list-style: none; padding: 0; margin: 0; }
+.selecao {
+  border: 1px solid var(--cor-borda); border-radius: var(--raio); padding: 18px;
+}
+.selecao .placeholder { height: 130px; margin-bottom: 12px; }
+.selecao h3 { font-size: 1.15rem; }
+.selecao p { margin: 0; font-size: 0.85rem; color: var(--cor-texto-suave); }
+
+/* ===== Tablet (≥ 600px): regras da parte 4 ===== */
+@media (min-width: 600px) {
+  .grade-selecoes { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ===== Desktop (≥ 900px): regras da parte 4 ===== */
+@media (min-width: 900px) {
+  .grade-selecoes { grid-template-columns: repeat(4, 1fr); }
+}
