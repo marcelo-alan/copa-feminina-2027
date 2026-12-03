@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Copa do Mundo Feminina 2027</title>
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
   <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
@@ -39,7 +39,45 @@
         <div class="hero__imagem placeholder">Imagem de destaque: [foto de jogadoras ou estádio]</div>
       </section>
 
-      <!-- PARTE 2 entra aqui: contagem, ingressos e "Explore a Copa" -->
+            <section class="contagem" aria-labelledby="titulo-contagem">
+        <h2 id="titulo-contagem">Faltam para a abertura no Maracanã</h2>
+        <div class="contagem__numeros">
+          <div class="contagem__item"><span class="contagem__valor" id="dias">000</span><span class="contagem__rotulo">dias</span></div>
+          <div class="contagem__item"><span class="contagem__valor" id="horas">00</span><span class="contagem__rotulo">horas</span></div>
+          <div class="contagem__item"><span class="contagem__valor" id="minutos">00</span><span class="contagem__rotulo">minutos</span></div>
+        </div>
+        <p class="contagem__nota">Números atualizados por JavaScript (T11)</p>
+      </section>
+
+      <section class="ingressos" aria-labelledby="titulo-ingressos">
+        <div>
+          <h2 id="titulo-ingressos">Ingressos</h2>
+          <p>A venda abre em 1º de dezembro de 2026, às 10h (horário de Brasília), com entradas a partir de R$ 30. Os ingressos são vendidos só pelo site oficial da FIFA.</p>
+        </div>
+        <!-- Troque o href pelo link oficial de venda da FIFA -->
+        <a class="botao" href="https://www.fifa.com" target="_blank" rel="noopener noreferrer">Comprar no site da FIFA <small>(abre em nova aba)</small></a>
+      </section>
+
+      <section class="explore" aria-labelledby="titulo-explore">
+        <h2 id="titulo-explore">Explore a Copa</h2>
+        <div class="explore__grade">
+          <article class="cartao-link">
+            <h3>32 seleções</h3>
+            <p>Quem já garantiu vaga, por confederação.</p>
+            <a href="selecoes.html">Ver seleções</a>
+          </article>
+          <article class="cartao-link">
+            <h3>8 cidades-sede</h3>
+            <p>Os estádios que recebem os jogos.</p>
+            <a href="sedes.html">Ver sedes</a>
+          </article>
+          <article class="cartao-link">
+            <h3>Jogos do Brasil</h3>
+            <p>Datas, estádios e o seu palpite.</p>
+            <a href="jogos.html">Ver jogos</a>
+          </article>
+        </div>
+      </section>
 
     </div>
   </main>

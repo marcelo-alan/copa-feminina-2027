@@ -122,3 +122,67 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* ===== Página inicial: contagem regressiva ===== */
+.contagem {
+  background: var(--cor-superficie); border-radius: var(--raio);
+  padding: 28px var(--espaco); margin-top: 40px; text-align: center;
+}
+.contagem h2 { font-size: 1.25rem; }
+.contagem__numeros { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.contagem__item {
+  background: var(--cor-fundo); border: 1px solid var(--cor-borda); border-radius: var(--raio);
+  min-width: 108px; padding: 10px 14px;
+}
+.contagem__valor { display: block; font-size: 2rem; font-weight: 800; line-height: 1.2; }
+.contagem__rotulo { font-size: 0.8rem; color: var(--cor-texto-suave); }
+.contagem__nota { font-size: 0.8rem; color: var(--cor-texto-suave); margin: 0; }
+
+/* ===== Página inicial: ingressos ===== */
+.ingressos {
+  border: 2px solid var(--cor-destaque); border-radius: var(--raio);
+  padding: 20px var(--espaco); margin-top: 24px;
+  display: flex; flex-direction: column; gap: 16px; align-items: flex-start;
+}
+.ingressos h2 { font-size: 1.4rem; margin-bottom: 4px; }
+.ingressos p { margin: 0; }
+
+/* ===== Página inicial: Explore a Copa ===== */
+.explore { margin-top: 40px; }
+.explore__grade { display: grid; gap: 16px; grid-template-columns: 1fr; }
+.cartao-link {
+  border: 1px solid var(--cor-borda); border-radius: var(--raio); padding: 18px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.cartao-link p { margin: 0; font-size: 0.95rem; }
+.cartao-link a { font-weight: 700; margin-top: auto; padding-top: 10px; }
+
+/* ===== Tablet (≥ 600px): regras da parte 2 ===== */
+@media (min-width: 600px) {
+  .explore__grade { grid-template-columns: repeat(3, 1fr); }
+  .ingressos { flex-direction: row; align-items: center; justify-content: space-between; }
+}
+
+/* ===== Páginas internas: título e nota ===== */
+.titulo-pagina { padding: 40px 0 20px; }
+.titulo-pagina p { color: var(--cor-texto-suave); max-width: 60ch; margin: 0; }
+.nota-dev { font-size: 0.85rem; color: var(--cor-texto-suave); margin-top: 20px; }
+
+/* ===== Sedes ===== */
+.grade-sedes { display: grid; gap: 20px; grid-template-columns: 1fr; list-style: none; padding: 0; margin: 0; }
+.sede { border: 1px solid var(--cor-borda); border-radius: var(--raio); overflow: hidden; }
+.sede .placeholder { height: 170px; border: 0; border-bottom: 2px dashed #9a9a9a; border-radius: 0; }
+.sede__info { padding: 14px 18px 18px; }
+.sede__info h3 { font-size: 1.15rem; }
+.sede__info p { margin: 0; font-size: 0.9rem; }
+.sede__info .sede__dados { font-size: 0.85rem; color: var(--cor-texto-suave); margin-top: 2px; }
+
+/* ===== Tablet (≥ 600px): regras da parte 3 ===== */
+@media (min-width: 600px) {
+  .grade-sedes { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ===== Desktop (≥ 900px): regras da parte 3 ===== */
+@media (min-width: 900px) {
+  .grade-sedes { grid-template-columns: repeat(4, 1fr); }
+}
