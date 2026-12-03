@@ -1,11 +1,15 @@
 /* ===== Copa Feminina 2027 — estilos compartilhados ===== */
 :root {
-  --cor-texto: #1f1f1f;
-  --cor-texto-suave: #4a4a4a;
+  --cor-texto: #14231b;
+  --cor-texto-suave: #43524a;
   --cor-fundo: #ffffff;
-  --cor-superficie: #f1f1f1;
-  --cor-borda: #c8c8c8;
-  --cor-destaque: #1f1f1f;
+  --cor-superficie: #eef4ec;
+  --cor-borda: #c9d6c6;
+  --cor-destaque: #002776;
+  --cor-azul: #002776;
+  --cor-azul-escuro: #001a50;
+  --cor-primaria: #0a6b3a;
+  --cor-amarelo: #ffdf00;
   --raio: 10px;
   --largura-max: 1100px;
   --espaco: 24px;
@@ -274,3 +278,56 @@ fieldset.placar legend { font-weight: 700; font-size: 0.95rem; padding: 0 6px; }
 @media (min-width: 900px) {
   .jogos-layout { grid-template-columns: 1fr 1fr; gap: 36px; }
 }
+
+/* ===== Tema: Copa no Brasil ===== */
+h1 { color: var(--cor-azul); }
+
+/* Faixa nas cores do Brasil no topo do cabeçalho */
+.cabecalho::before {
+  content: "";
+  display: block;
+  height: 6px;
+  background: linear-gradient(90deg,
+    var(--cor-primaria) 0 34%,
+    var(--cor-amarelo) 34% 67%,
+    var(--cor-azul) 67% 100%);
+}
+
+.menu a[aria-current="page"] {
+  color: var(--cor-primaria);
+  border-bottom-color: var(--cor-primaria);
+}
+
+.botao:hover { background: var(--cor-azul-escuro); }
+.botao--secundario { color: var(--cor-azul); }
+.botao--secundario:hover { background: #fff6b3; }
+
+.hero__chamada { color: var(--cor-primaria); }
+
+/* Contagem regressiva */
+.contagem { background: var(--cor-azul); color: #fff; }
+.contagem__item { background: #0b3a96; border-color: #2d57b3; }
+.contagem__valor { color: var(--cor-amarelo); }
+.contagem__rotulo,
+.contagem__nota { color: #dbe6ff; }
+
+/* Ingressos */
+.ingressos { border-color: var(--cor-primaria); background: #fffbe0; }
+
+/* Cards "Explore a Copa": faixa verde, amarela e azul */
+.cartao-link { border-top: 4px solid var(--cor-primaria); }
+.cartao-link:nth-child(2) { border-top-color: var(--cor-amarelo); }
+.cartao-link:nth-child(3) { border-top-color: var(--cor-azul); }
+.cartao-link a { color: var(--cor-azul); }
+
+/* Filtros */
+.chip:hover { background: #fff6b3; }
+
+/* Jogos: caixa da data em amarelo */
+.jogo__data { background: var(--cor-amarelo); color: var(--cor-texto); }
+.jogo__mes { color: var(--cor-texto); }
+
+/* Rodapé */
+.rodape { background: var(--cor-azul); color: #dbe6ff; border-top: 0; }
+.rodape a { color: #fff; }
+.rodape a:focus-visible { outline-color: var(--cor-amarelo); }
