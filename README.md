@@ -57,7 +57,7 @@ Também dá para abrir o `index.html` direto no navegador.
 - [x] Contagem regressiva, ingressos e Explore a Copa (visual)
 - [x] Página de sedes
 - [x] Página de seleções (visual)
-- [ ] Página de jogos do Brasil e formulário de palpite
+- [x] Página de jogos do Brasil e formulário de palpite
 - [ ] JavaScript da contagem regressiva
 - [ ] JavaScript dos filtros e busca, com dados em `dados/selecoes.json`
 
