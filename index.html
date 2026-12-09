@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Copa do Mundo Feminina 2027</title>
-  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
@@ -14,9 +14,9 @@
       <nav aria-label="Principal">
         <ul class="menu">
           <li><a href="index.html" aria-current="page">Início</a></li>
-          <li><a href="selecoes.html">Seleções</a></li>
-          <li><a href="sedes.html">Sedes</a></li>
-          <li><a href="jogos.html">Jogos</a></li>
+          <li><a href="html/selecoes.html">Seleções</a></li>
+          <li><a href="html/sedes.html">Sedes</a></li>
+          <li><a href="html/jogos.html">Jogos</a></li>
         </ul>
       </nav>
     </div>
@@ -29,32 +29,32 @@
         <div class="hero__texto">
           <p class="hero__chamada">Brasil · Primeira edição na América do Sul</p>
           <h1 id="titulo-hero">Copa do Mundo Feminina 2027</h1>
-          <p>De 24 de junho a 25 de julho de 2027, com 32 seleções em 8 cidades-sede.</p>
+          <p>De 24 de junho a 25 de julho de 2027, com 32 seleções em 8 cidades-sede. A abertura e a final são no Maracanã.</p>
           <div class="hero__botoes">
-            <a class="botao" href="jogos.html">Ver jogos do Brasil</a>
-            <a class="botao botao--secundario" href="sedes.html">Conhecer as sedes</a>
+            <a class="botao" href="html/jogos.html">Ver jogos do Brasil</a>
+            <a class="botao botao--secundario" href="html/sedes.html">Conhecer as sedes</a>
           </div>
         </div>
-        <!-- Troque o placeholder por: <img src="img/destaque.jpg" alt="..."> -->
-        <div class="hero__imagem placeholder">Imagem de destaque: [foto de jogadoras ou estádio]</div>
+        <div class="hero__imagem">
+          <img src="img/hero-copa.svg" width="640" height="480" alt="Ilustração de uma bola de futebol diante de um losango amarelo sobre fundo verde, nas cores do Brasil">
+        </div>
       </section>
 
-            <section class="contagem" aria-labelledby="titulo-contagem">
+      <section class="contagem" aria-labelledby="titulo-contagem">
         <h2 id="titulo-contagem">Faltam para a abertura no Maracanã</h2>
         <div class="contagem__numeros">
           <div class="contagem__item"><span class="contagem__valor" id="dias">000</span><span class="contagem__rotulo">dias</span></div>
           <div class="contagem__item"><span class="contagem__valor" id="horas">00</span><span class="contagem__rotulo">horas</span></div>
           <div class="contagem__item"><span class="contagem__valor" id="minutos">00</span><span class="contagem__rotulo">minutos</span></div>
         </div>
-        <p class="contagem__nota">Números atualizados por JavaScript (T11)</p>
+        <p class="contagem__nota">Contagem até 24 de junho de 2027, em horário de Brasília. O horário do jogo ainda será divulgado.</p>
       </section>
 
       <section class="ingressos" aria-labelledby="titulo-ingressos">
         <div>
           <h2 id="titulo-ingressos">Ingressos</h2>
-          <p>A venda abre em 1º de dezembro de 2026, às 10h (horário de Brasília), com entradas a partir de R$ 30. Os ingressos são vendidos só pelo site oficial da FIFA.</p>
+          <p>A venda começou em 1º de dezembro de 2026, com entradas a partir de US$ 5. Os ingressos são vendidos pelo site oficial da FIFA, e novas fases de venda serão abertas.</p>
         </div>
-        <!-- Troque o href pelo link oficial de venda da FIFA -->
         <a class="botao" href="https://www.fifa.com" target="_blank" rel="noopener noreferrer">Comprar no site da FIFA <small>(abre em nova aba)</small></a>
       </section>
 
@@ -63,18 +63,18 @@
         <div class="explore__grade">
           <article class="cartao-link">
             <h3>32 seleções</h3>
-            <p>Quem já garantiu vaga, por confederação.</p>
-            <a href="selecoes.html">Ver seleções</a>
+            <p>29 já garantiram vaga. Veja por confederação.</p>
+            <a href="html/selecoes.html">Ver seleções</a>
           </article>
           <article class="cartao-link">
             <h3>8 cidades-sede</h3>
-            <p>Os estádios que recebem os jogos.</p>
-            <a href="sedes.html">Ver sedes</a>
+            <p>Os estádios que recebem os 64 jogos.</p>
+            <a href="html/sedes.html">Ver sedes</a>
           </article>
           <article class="cartao-link">
             <h3>Jogos do Brasil</h3>
             <p>Datas, estádios e o seu palpite.</p>
-            <a href="jogos.html">Ver jogos</a>
+            <a href="html/jogos.html">Ver jogos</a>
           </article>
         </div>
       </section>
@@ -84,8 +84,9 @@
 
   <footer class="rodape">
     <div class="container">
-      <p>Projeto escolar de Desenvolvimento Web · Fontes dos dados: <a href="#">[links das fontes]</a></p>
+      <p>Projeto escolar de Desenvolvimento Web · Fontes dos dados: <a href="https://www.folhape.com.br/esportes/copa-do-mundo-feminina-2027-veja-paises-ja-classificados-e-potes-para/528144/" target="_blank" rel="noopener noreferrer">Folha de Pernambuco</a>, <a href="https://www.tnh1.com.br/noticia/nid/copa-do-mundo-no-brasil-em-2027-veja-os-jogos-de-cada-estadio/" target="_blank" rel="noopener noreferrer">TNH1</a> e FIFA, via imprensa</p>
     </div>
   </footer>
+  <script src="js/contagem.js" defer></script>
 </body>
 </html>

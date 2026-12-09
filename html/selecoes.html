@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Seleções classificadas · Copa Feminina 2027</title>
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
   <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
@@ -13,7 +13,7 @@
       <a class="logo" href="../index.html">Copa Feminina 2027</a>
       <nav aria-label="Principal">
         <ul class="menu">
-          <li><a href="index.html">Início</a></li>
+          <li><a href="../index.html">Início</a></li>
           <li><a href="selecoes.html" aria-current="page">Seleções</a></li>
           <li><a href="sedes.html">Sedes</a></li>
           <li><a href="jogos.html">Jogos</a></li>
@@ -27,7 +27,7 @@
 
       <div class="titulo-pagina">
         <h1>Seleções classificadas</h1>
-        <p>32 vagas no total. A lista cresce conforme as eliminatórias e a repescagem terminam.</p>
+        <p>29 das 32 vagas já estão definidas. As três últimas saem da repescagem mundial, de 23 de fevereiro a 6 de março de 2027, entre Áustria, Venezuela, Haiti, El Salvador, Gana e África do Sul.</p>
       </div>
 
       <section class="filtros" aria-label="Filtros">
@@ -41,66 +41,26 @@
           <button type="button" class="chip" data-confederacao="UEFA" aria-pressed="false">UEFA</button>
         </div>
         <div class="filtros__busca">
-          <label for="busca">Buscar seleção (desafio D5.2)</label>
+          <label for="busca">Buscar seleção</label>
           <input type="search" id="busca" name="busca" placeholder="Digite um nome">
         </div>
-        <p class="filtros__contagem" aria-live="polite">Mostrando <span id="total-selecoes">[N]</span> seleções</p>
+        <p class="filtros__contagem" aria-live="polite">Mostrando <span id="total-selecoes">29</span> seleções</p>
       </section>
 
-      <!-- Estes cards serão gerados por JavaScript a partir de dados/selecoes.json (T12).
-           Abaixo, 8 cards de exemplo para estilizar. -->
       <ul class="grade-selecoes" id="lista-selecoes">
-        <li class="selecao">
-          <div class="placeholder">Bandeira ou sigla</div>
-          <h3>[Nome da seleção]</h3>
-          <p>[Confederação]</p>
-        </li>
-        <li class="selecao">
-          <div class="placeholder">Bandeira ou sigla</div>
-          <h3>[Nome da seleção]</h3>
-          <p>[Confederação]</p>
-        </li>
-        <li class="selecao">
-          <div class="placeholder">Bandeira ou sigla</div>
-          <h3>[Nome da seleção]</h3>
-          <p>[Confederação]</p>
-        </li>
-        <li class="selecao">
-          <div class="placeholder">Bandeira ou sigla</div>
-          <h3>[Nome da seleção]</h3>
-          <p>[Confederação]</p>
-        </li>
-        <li class="selecao">
-          <div class="placeholder">Bandeira ou sigla</div>
-          <h3>[Nome da seleção]</h3>
-          <p>[Confederação]</p>
-        </li>
-        <li class="selecao">
-          <div class="placeholder">Bandeira ou sigla</div>
-          <h3>[Nome da seleção]</h3>
-          <p>[Confederação]</p>
-        </li>
-        <li class="selecao">
-          <div class="placeholder">Bandeira ou sigla</div>
-          <h3>[Nome da seleção]</h3>
-          <p>[Confederação]</p>
-        </li>
-        <li class="selecao">
-          <div class="placeholder">Bandeira ou sigla</div>
-          <h3>[Nome da seleção]</h3>
-          <p>[Confederação]</p>
-        </li>
+        <li class="selecao selecao--aviso">Carregando seleções...</li>
       </ul>
 
-      <p class="nota-dev">Cards gerados a partir de dados/selecoes.json (T12), com a fonte de cada informação.</p>
+      <p class="nota-dev">Ranking da FIFA de dezembro de 2026. Dados em dados/selecoes.json. Para ver a lista, abra o site com o Live Server ou outro servidor local.</p>
 
     </div>
   </main>
 
   <footer class="rodape">
     <div class="container">
-      <p>Projeto escolar de Desenvolvimento Web · Fontes dos dados: <a href="#">[links das fontes]</a></p>
+      <p>Projeto escolar de Desenvolvimento Web · Fontes dos dados: <a href="https://www.folhape.com.br/esportes/copa-do-mundo-feminina-2027-veja-paises-ja-classificados-e-potes-para/528144/" target="_blank" rel="noopener noreferrer">Folha de Pernambuco</a>, <a href="https://www.tnh1.com.br/noticia/nid/copa-do-mundo-no-brasil-em-2027-veja-os-jogos-de-cada-estadio/" target="_blank" rel="noopener noreferrer">TNH1</a> e FIFA, via imprensa</p>
     </div>
   </footer>
+  <script src="../js/selecoes.js" defer></script>
 </body>
 </html>

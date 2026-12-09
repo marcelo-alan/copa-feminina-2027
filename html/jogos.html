@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jogos do Brasil · Copa Feminina 2027</title>
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
   <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
@@ -13,7 +13,7 @@
       <a class="logo" href="../index.html">Copa Feminina 2027</a>
       <nav aria-label="Principal">
         <ul class="menu">
-          <li><a href="index.html">Início</a></li>
+          <li><a href="../index.html">Início</a></li>
           <li><a href="selecoes.html">Seleções</a></li>
           <li><a href="sedes.html">Sedes</a></li>
           <li><a href="jogos.html" aria-current="page">Jogos</a></li>
@@ -27,28 +27,28 @@
 
       <section aria-labelledby="titulo-jogos">
         <h1 id="titulo-jogos">Jogos do Brasil</h1>
-        <p>Fase de grupos. As adversárias saem no sorteio.</p>
+        <p>O Brasil é cabeça de chave do Grupo A. As adversárias saem no sorteio de 11 de dezembro de 2026, no Rio de Janeiro.</p>
 
         <ul class="jogos-lista">
           <li class="jogo">
-            <div class="jogo__data"><span class="jogo__dia">24</span><span class="jogo__mes">jun</span></div>
+            <div class="jogo__data"><time datetime="2027-06-24"><span class="jogo__dia">24</span><span class="jogo__mes">jun</span></time></div>
             <div>
-              <h3>Brasil x [Adversária]</h3>
+              <h3>Brasil x adversária a definir</h3>
               <p>Rio de Janeiro · Maracanã · jogo de abertura</p>
             </div>
           </li>
           <li class="jogo">
-            <div class="jogo__data"><span class="jogo__dia">29</span><span class="jogo__mes">jun</span></div>
+            <div class="jogo__data"><time datetime="2027-06-29"><span class="jogo__dia">29</span><span class="jogo__mes">jun</span></time></div>
             <div>
-              <h3>Brasil x [Adversária]</h3>
-              <p>São Paulo · [Estádio]</p>
+              <h3>Brasil x adversária a definir</h3>
+              <p>São Paulo · Neo Química Arena (Arena Itaquera)</p>
             </div>
           </li>
           <li class="jogo">
-            <div class="jogo__data"><span class="jogo__dia">04</span><span class="jogo__mes">jul</span></div>
+            <div class="jogo__data"><time datetime="2027-07-04"><span class="jogo__dia">04</span><span class="jogo__mes">jul</span></time></div>
             <div>
-              <h3>Brasil x [Adversária]</h3>
-              <p>Brasília · [Estádio]</p>
+              <h3>Brasil x adversária a definir</h3>
+              <p>Brasília · Estádio Nacional (Mané Garrincha)</p>
             </div>
           </li>
         </ul>
@@ -58,7 +58,7 @@
         <h2 id="titulo-palpite">Deixe seu palpite</h2>
         <p class="palpite__aviso">Campos com * são obrigatórios.</p>
 
-        <form action="#" method="post">
+        <form action="#" method="post" id="form-palpite">
           <div class="campo">
             <label for="nome">Nome *</label>
             <input type="text" id="nome" name="nome" required autocomplete="name">
@@ -69,7 +69,7 @@
           </div>
 
           <fieldset class="placar">
-            <legend>Brasil x [Adversária] · 24/06</legend>
+            <legend>Brasil x adversária · 24/06</legend>
             <div class="placar__campos">
               <div>
                 <label for="gols-brasil-1">Gols do Brasil</label>
@@ -83,7 +83,7 @@
           </fieldset>
 
           <fieldset class="placar">
-            <legend>Brasil x [Adversária] · 29/06</legend>
+            <legend>Brasil x adversária · 29/06</legend>
             <div class="placar__campos">
               <div>
                 <label for="gols-brasil-2">Gols do Brasil</label>
@@ -97,7 +97,7 @@
           </fieldset>
 
           <fieldset class="placar">
-            <legend>Brasil x [Adversária] · 04/07</legend>
+            <legend>Brasil x adversária · 04/07</legend>
             <div class="placar__campos">
               <div>
                 <label for="gols-brasil-3">Gols do Brasil</label>
@@ -112,6 +112,7 @@
 
           <button type="submit" class="botao">Enviar palpite</button>
         </form>
+        <div id="resultado-palpite" class="resultado" role="status" aria-live="polite" hidden></div>
       </section>
 
     </div>
@@ -119,8 +120,9 @@
 
   <footer class="rodape">
     <div class="container">
-      <p>Projeto escolar de Desenvolvimento Web · Fontes dos dados: <a href="#">[links das fontes]</a></p>
+      <p>Projeto escolar de Desenvolvimento Web · Fontes dos dados: <a href="https://www.folhape.com.br/esportes/copa-do-mundo-feminina-2027-veja-paises-ja-classificados-e-potes-para/528144/" target="_blank" rel="noopener noreferrer">Folha de Pernambuco</a>, <a href="https://www.tnh1.com.br/noticia/nid/copa-do-mundo-no-brasil-em-2027-veja-os-jogos-de-cada-estadio/" target="_blank" rel="noopener noreferrer">TNH1</a> e FIFA, via imprensa</p>
     </div>
   </footer>
+  <script src="../js/palpite.js" defer></script>
 </body>
 </html>
