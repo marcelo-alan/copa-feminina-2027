@@ -1,0 +1,41 @@
+{
+  "atualizadoEm": "2026-12-09",
+  "fonte": "Folha de Pernambuco / Estadão Conteúdo, 06/12/2026",
+  "fonteUrl": "https://www.folhape.com.br/esportes/copa-do-mundo-feminina-2027-veja-paises-ja-classificados-e-potes-para/528144/",
+  "repescagem": {
+    "periodo": "23 de fevereiro a 6 de março de 2027",
+    "vagas": 3,
+    "selecoes": ["Áustria", "Venezuela", "Haiti", "El Salvador", "Gana", "África do Sul"]
+  },
+  "selecoes": [
+    { "nome": "Brasil", "sigla": "BRA", "confederacao": "Conmebol", "ranking": null, "observacao": "País-sede" },
+    { "nome": "Argentina", "sigla": "ARG", "confederacao": "Conmebol", "ranking": 29, "observacao": null },
+    { "nome": "Colômbia", "sigla": "COL", "confederacao": "Conmebol", "ranking": 22, "observacao": null },
+    { "nome": "Estados Unidos", "sigla": "USA", "confederacao": "Concacaf", "ranking": 4, "observacao": null },
+    { "nome": "Canadá", "sigla": "CAN", "confederacao": "Concacaf", "ranking": 8, "observacao": null },
+    { "nome": "México", "sigla": "MEX", "confederacao": "Concacaf", "ranking": 28, "observacao": null },
+    { "nome": "Jamaica", "sigla": "JAM", "confederacao": "Concacaf", "ranking": 35, "observacao": null },
+    { "nome": "Espanha", "sigla": "ESP", "confederacao": "UEFA", "ranking": 1, "observacao": "Atual campeã mundial" },
+    { "nome": "Inglaterra", "sigla": "ENG", "confederacao": "UEFA", "ranking": 2, "observacao": "Vice-campeã mundial" },
+    { "nome": "Alemanha", "sigla": "GER", "confederacao": "UEFA", "ranking": 3, "observacao": null },
+    { "nome": "França", "sigla": "FRA", "confederacao": "UEFA", "ranking": 6, "observacao": null },
+    { "nome": "Holanda", "sigla": "NED", "confederacao": "UEFA", "ranking": 9, "observacao": null },
+    { "nome": "Suécia", "sigla": "SWE", "confederacao": "UEFA", "ranking": 10, "observacao": null },
+    { "nome": "Dinamarca", "sigla": "DEN", "confederacao": "UEFA", "ranking": 11, "observacao": null },
+    { "nome": "Noruega", "sigla": "NOR", "confederacao": "UEFA", "ranking": 13, "observacao": null },
+    { "nome": "Itália", "sigla": "ITA", "confederacao": "UEFA", "ranking": 14, "observacao": null },
+    { "nome": "Islândia", "sigla": "ISL", "confederacao": "UEFA", "ranking": 16, "observacao": "Estreia em Copas" },
+    { "nome": "Irlanda", "sigla": "IRL", "confederacao": "UEFA", "ranking": 17, "observacao": null },
+    { "nome": "Japão", "sigla": "JPN", "confederacao": "AFC", "ranking": 5, "observacao": null },
+    { "nome": "Austrália", "sigla": "AUS", "confederacao": "AFC", "ranking": 15, "observacao": null },
+    { "nome": "Coreia do Norte", "sigla": "PRK", "confederacao": "AFC", "ranking": 12, "observacao": null },
+    { "nome": "China", "sigla": "CHN", "confederacao": "AFC", "ranking": 19, "observacao": null },
+    { "nome": "Coreia do Sul", "sigla": "KOR", "confederacao": "AFC", "ranking": 20, "observacao": null },
+    { "nome": "Filipinas", "sigla": "PHI", "confederacao": "AFC", "ranking": 39, "observacao": null },
+    { "nome": "Camarões", "sigla": "CMR", "confederacao": "CAF", "ranking": 60, "observacao": null },
+    { "nome": "Marrocos", "sigla": "MAR", "confederacao": "CAF", "ranking": 65, "observacao": null },
+    { "nome": "Argélia", "sigla": "ALG", "confederacao": "CAF", "ranking": 73, "observacao": null },
+    { "nome": "Maláui", "sigla": "MWI", "confederacao": "CAF", "ranking": 99, "observacao": null },
+    { "nome": "Nova Zelândia", "sigla": "NZL", "confederacao": "OFC", "ranking": 33, "observacao": null }
+  ]
+}
